@@ -31,6 +31,7 @@ Call :Del "Vonage Business.lnk"
 Call :Del "Winaero Tweaker.lnk"
 Call :Del "Zoom.lnk"
 Call :Del "Zoom Workplace.lnk"
+Call :Del "WiFiman Desktop.lnk"
 
 
 GoTo :EOF
